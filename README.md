@@ -65,7 +65,7 @@ The trained model is integrated with a web application.
 
 ### Web Application
 
-* Streamlit
+* Streamlit 
 
 
 ## 🚀 How to Run
