@@ -73,8 +73,8 @@ The trained model is integrated with a web application.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/manan-korpe/house_price_prediction.git
-cd house-price-prediction
+git clone https://github.com/Takshil-Thakor7/HomePulse-ML.git
+cd HomePulse-ML
 ```
 
 ### 2. Create Virtual Environment
@@ -109,8 +109,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-**Manan Korpe**
 
-GitHub: `https://github.com/manan-korpe`
 
 ---
